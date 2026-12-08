@@ -4,7 +4,7 @@ class ATM
 {
     static void Main()
     {
-        double balance = 1000; // Starting balance
+        double balance = 1000;
         bool running = true;
 
         while (running)
